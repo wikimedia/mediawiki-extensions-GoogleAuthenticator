@@ -1,8 +1,16 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"google2fa-token-label": "ٹوکن"
+	"googleauthenticator-desc": "ورتݨ آلیاں کوں گوگل ݙو عنصری تصدیق نال لاگ ان تھیوݨ دی اجازت ݙیوو",
+	"google2fa-info": "تہاکوں ایں وکی تے 2 عنصری تصدیق ورتݨی پوندی ہے۔",
+	"google2fa-token-label": "ٹوکن",
+	"google2fa-secret-img": "اپݨی GoogleAuthenticator ایپ وچ ایں ایپلیکیشن کوں محفوظ کرݨ کیتے ہیٹھاں QR <span class=\"g2faqr\">$1</span> سکین کرو یا بݨی چابی: <strong>$2</strong> ورتو",
+	"google2fa-rescue-codes": "ترائے کوڈ (انہاں کوں لکھ گھنو!) ہیٹھاں بچاوݨ چابیاں دے طور تے ورتݨ کیتے محفوظ کرو:<ul><li>$1</li><li>$2</li><li>$3</li></ul>",
+	"google2fa-login-failure": "غلط کوڈ ݙتا ڳیا۔ ولا کوشش کرو۔",
+	"google2fa-login-retry-limit": "سارے ݙتے کوڈ غلط ہن۔ بعد وچ ولا کوشش کرو۔",
+	"google2fa-resetted": "تساں ہک بچاوݨ کوڈ لکھے۔ نویں تصدیق اتے بچاوݨ کوڈ بݨاوݨ کیتے ولا لاگ ان تھیوو۔"
 }
